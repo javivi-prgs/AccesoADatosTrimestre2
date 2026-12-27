@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="535c0109-4712-4f3a-81da-c3358c177d74" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/prettier.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-series-final/src/app.controller.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-series-final/src/app.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-series-final/src/app.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-series-final/src/main.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/api-series-final" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;javivi-prgs&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/javivi-prgs/AccesoADatosTrimestre2.git&quot;,
+    &quot;accountId&quot;: &quot;6d00346c-ca00-4fe9-bffa-386c3e9e64ca&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4393094830435906" />
+      <entry key="MS500" value="2.2449323339243663" />
+      <entry key="S2" value="3.1174485405542667" />
+      <entry key="S5" value="3.935088244314252" />
+      <entry key="S10" value="4.60271276410284" />
+      <entry key="S30" value="5.742653156269934" />
+      <entry key="S60" value="6.2790099124414" />
+      <entry key="M2" value="6.720797946260674" />
+      <entry key="M5" value="8.24100415338011" />
+      <entry key="M10" value="14.802185604677945" />
+      <entry key="M15" value="29.292360232326146" />
+      <entry key="M30" value="83.33567491912623" />
+      <entry key="H1" value="154.55686606936553" />
+      <entry key="H2" value="213.76105328431595" />
+      <entry key="H4" value="252.16298286217778" />
+      <entry key="D1" value="289.78493956892834" />
+      <entry key="W1" value="296.81147998325207" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1101614171536144E-184" />
+      <entry key="S5" value="2.619114300673088E-74" />
+      <entry key="S10" value="1.6183677890618958E-37" />
+      <entry key="S30" value="5.449530345929291E-13" />
+      <entry key="S60" value="7.382093565649107E-7" />
+      <entry key="M2" value="8.594566264938107E-4" />
+      <entry key="M5" value="0.06705901346887173" />
+      <entry key="M10" value="0.5240516999435496" />
+      <entry key="M15" value="1.364508721688569" />
+      <entry key="M30" value="4.119654169292629" />
+      <entry key="H1" value="7.498719291780269" />
+      <entry key="H2" value="10.216170281240327" />
+      <entry key="H4" value="11.950973420266783" />
+      <entry key="D1" value="13.63429221799316" />
+      <entry key="W1" value="13.947129441424616" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4165013291086719" />
+      <entry key="MS500" value="2.236998488193929" />
+      <entry key="S2" value="3.1146198024514096" />
+      <entry key="S5" value="3.933643243543801" />
+      <entry key="S10" value="4.601795948656799" />
+      <entry key="S30" value="5.742187253558462" />
+      <entry key="S60" value="6.278735136737848" />
+      <entry key="M2" value="6.721494685768879" />
+      <entry key="M5" value="8.307750560108381" />
+      <entry key="M10" value="15.325173606260124" />
+      <entry key="M15" value="30.654763182288974" />
+      <entry key="M30" value="87.45144384529712" />
+      <entry key="H1" value="162.05163838264733" />
+      <entry key="H2" value="223.97438260974977" />
+      <entry key="H4" value="264.11224846692687" />
+      <entry key="D1" value="303.4188996079348" />
+      <entry key="W1" value="310.7585606932051" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O0mZmnhRInlJOMorLc8S3wzYD7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "git.auto.fetch.suggestion.counter": "1",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/Javavivi/WebstormProjects/AccesoADatosTrimestre2/api-series-final/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "C:\\Users\\Javavivi\\WebstormProjects\\AccesoADatosTrimestre2\\api-series-final\\node_modules\\prettier",
+    "settings.editor.selected.configurable": "preferences.general",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "C:\\Users\\Javavivi\\WebstormProjects\\AccesoADatosTrimestre2\\api-series-final\\node_modules\\typescript\\lib"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final\src" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final" />
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final\src\serie\schemas" />
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final\src\serie\dto" />
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final\src\serie\interfaces" />
+      <recent name="C:\Users\Javavivi\WebstormProjects\AccesoADatosTrimestre2\api-series-final\src\serie" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="535c0109-4712-4f3a-81da-c3358c177d74" name="Changes" comment="" />
+      <created>1798288916811</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798288916811</updated>
+      <workItem from="1798288917814" duration="834000" />
+      <workItem from="1798332048147" duration="116000" />
+      <workItem from="1798332333793" duration="73000" />
+      <workItem from="1798332465981" duration="673000" />
+      <workItem from="1798333156403" duration="22000" />
+      <workItem from="1798333306856" duration="1278000" />
+      <workItem from="1798366947668" duration="6177000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
