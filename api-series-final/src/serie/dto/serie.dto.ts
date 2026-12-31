@@ -2,9 +2,11 @@ import {
   ArrayMinSize,
   IsArray,
   IsDateString,
+  IsEmail,
   IsInt,
   IsNotEmpty,
   IsString,
+  Max,
   Min,
   ValidateNested,
 } from 'class-validator';
@@ -18,6 +20,16 @@ export class CategoriaDto {
   @IsString()
   @IsNotEmpty()
   imagen: string;
+}
+
+export class PuntuacionDto {
+  @IsEmail()
+  email: string;
+
+  @IsInt()
+  @Min(1)
+  @Max(10)
+  puntuacion: number;
 }
 
 export class SerieDto {

@@ -2,7 +2,12 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { Serie } from './interfaces/serie.interfaces.interface.js';
-import { SerieDto } from './dto/serie.dto.js';
+import { PuntuacionDto, SerieDto } from './dto/serie.dto.js';
+
+// Quita el significado especial a símbolos como ( o * para buscarlos como texto normal
+function escaparTexto(texto: string): string {
+  return texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
 
 @Injectable()
 export class SerieService {
@@ -32,7 +37,7 @@ export class SerieService {
   }
 
   async getSeriesByQuery(query: string): Promise<Serie[]> {
-    const regex = new RegExp(query, 'i');
+    const regex = new RegExp(escaparTexto(query), 'i');
     return await this.serieModel
       .find({
         $or: [{ titulo: regex }, { sinopsis: regex }],
@@ -104,7 +109,43 @@ export class SerieService {
   }
 
   async getSeriesByCategoria(categoria: string): Promise<Serie[]> {
-    const regex = new RegExp(categoria, 'i');
+    const regex = new RegExp(escaparTexto(categoria), 'i');
     return await this.serieModel.find({ 'categorias.nombre': regex }).exec();
+  }
+
+  async addPuntuacion(
+    id: string,
+    puntuacionDto: PuntuacionDto,
+  ): Promise<Serie> {
+    const serie = await this.serieModel.findById(id).exec();
+    if (!serie) {
+      throw new NotFoundException({
+        status: false,
+        message: 'Serie not found',
+        results: null,
+      });
+    }
+
+    const serieDoc = serie as Serie & {
+      puntuaciones: { email: string; puntuacion: number; fecha?: Date }[];
+      mediaPuntuacion: number;
+      save: () => Promise<Serie>;
+    };
+
+    serieDoc.puntuaciones.push({
+      email: puntuacionDto.email,
+      puntuacion: puntuacionDto.puntuacion,
+      fecha: new Date(),
+    });
+
+    const suma = serieDoc.puntuaciones.reduce(
+      (acc, item) => acc + item.puntuacion,
+      0,
+    );
+    serieDoc.mediaPuntuacion = Number(
+      (suma / serieDoc.puntuaciones.length).toFixed(1),
+    );
+
+    return await serieDoc.save();
   }
 }

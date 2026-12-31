@@ -12,7 +12,7 @@ import {
   Query,
 } from '@nestjs/common';
 import { SerieService } from './serie.service.js';
-import { SerieDto } from './dto/serie.dto.js';
+import { PuntuacionDto, SerieDto } from './dto/serie.dto.js';
 
 @Controller('api/v1/series')
 export class SerieController {
@@ -119,6 +119,28 @@ export class SerieController {
         results: data,
       };
     } catch (e: any) {
+      throw new BadRequestException({
+        status: false,
+        message: e.message,
+        results: null,
+      });
+    }
+  }
+
+  @Post(':id/puntuaciones')
+  async addPuntuacion(
+    @Param('id') id: string,
+    @Body() puntuacionDto: PuntuacionDto,
+  ) {
+    try {
+      const data = await this.serieService.addPuntuacion(id, puntuacionDto);
+      return {
+        status: true,
+        message: 'Puntuacion added successfully.',
+        results: data,
+      };
+    } catch (e: any) {
+      if (e instanceof NotFoundException) throw e;
       throw new BadRequestException({
         status: false,
         message: e.message,

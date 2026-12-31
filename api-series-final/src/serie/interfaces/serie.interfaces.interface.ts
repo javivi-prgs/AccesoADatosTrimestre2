@@ -3,6 +3,12 @@ export interface Categoria {
   imagen: string;
 }
 
+export interface Puntuacion {
+  email: string;
+  puntuacion: number;
+  fecha?: Date | string;
+}
+
 export interface Serie {
   _id: string;
   titulo: string;
@@ -11,4 +17,6 @@ export interface Serie {
   numeroCapitulos: number;
   fechaEmision: Date | string;
   sinopsis: string;
+  puntuaciones?: Puntuacion[];
+  mediaPuntuacion?: number;
 }
